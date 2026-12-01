@@ -66,6 +66,5 @@ def search_by_type(pokedata):
             print(pokemon["type"])
         else:
             print("No pokemon were found")
-        return match
 
-search_by_type(data)
+search_by_type(datatwo) 

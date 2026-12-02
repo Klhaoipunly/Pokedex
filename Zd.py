@@ -8,11 +8,10 @@
 
 import json
 
-with open("Jikan.json", "r", encoding="utf-8") as f:
+with open("Zjikan.json", "r", encoding="utf-8") as f:
     data = json.load(f)
 
 anime_list = data["data"]   # a list of 25 anime (each one is a dictionary)
-
 
 # ------------------------------------------------------------
 # Q1. Filtering and counting
@@ -21,9 +20,12 @@ anime_list = data["data"]   # a list of 25 anime (each one is a dictionary)
 # ------------------------------------------------------------
 
 def find_anime(anime_list):
+    the_thing = []
     for i in anime_list:
         if data["score"] > 9.0:
-            print()
+            print(["title_english"])
+    return the_thing
+find_anime(anime_list)
 # ------------------------------------------------------------
 # Q2. Accumulator
 # Calculate and print the average score of all the anime
